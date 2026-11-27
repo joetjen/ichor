@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -v \"state, pos\\)\\\\|context, pos\\)\\\\|, pos\\)$\")",
+      "Bash(mix compile *)",
+      "Bash(mix test *)",
+      "Bash(mix format *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git mv *)",
+      "Bash(grep -n \"run by \\\\`Grammar.VM.Tokenizer\\\\`\\\\|Grammar.VM.Program\\\\|module of these per grammar\" /Users/jan.oetjen/Projects/__mine__/ichor/lib/grammar/vm/program.ex)",
+      "Bash(sed -i '' 's/alias Grammar\\\\.Native\\\\.Runtime$/alias Grammar.Native.Runtime.Tokenizer/' lib/grammar/native/char_compiler.ex)",
+      "Bash(sed -i '' 's/Runtime\\\\./Tokenizer./g' lib/grammar/native/char_compiler.ex)",
+      "Bash(mix run *)",
+      "Bash(rm /tmp/native_engine_check.exs; mix test 2>&1 | tail -40)"
+    ],
+    "additionalDirectories": [
+      "/private/tmp"
+    ]
+  }
+}
